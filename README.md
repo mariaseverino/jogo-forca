@@ -1,73 +1,50 @@
-# React + TypeScript + Vite
+# 🕹️ Jogo da Forca
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Um jogo de forca clássico, moderno e responsivo, desenvolvido com **React** e **Tailwind CSS**. Este projeto foi criado para praticar conceitos de manipulação de estado, eventos de teclado e estilização condicional.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Funcionalidades
 
-## React Compiler
+-   **Interatividade Híbrida:** Suporte completo para eventos de teclado físico (`keydown`) e cliques no teclado virtual.
+-   **Sistema de Vidas:** Interface visual com corações que mudam de estado conforme o jogador erra.
+-   **Feedback Visual Inteligente:** As teclas do teclado virtual mudam de cor para indicar se a letra já foi usada e se estava correta ou errada.
+-   **Gerenciamento de Fluxo:** Telas separadas para Início, Jogo Ativo e Game Over/Vitória.
+-   **Design Moderno:** Interface limpa e responsiva construída com Tailwind CSS.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Tecnologias Utilizadas
 
-## Expanding the ESLint configuration
+| Tecnologia       | Descrição                                                           |
+| :--------------- | :------------------------------------------------------------------ |
+| **React**        | Biblioteca principal para construção da UI.                         |
+| **TypeScript**   | Tipagem estática para evitar bugs e melhorar o IntelliSense.        |
+| **Tailwind CSS** | Estilização rápida e eficiente via classes utilitárias.             |
+| **Lucide React** | Biblioteca de ícones (utilizada para os corações de vida).          |
+| **Vite**         | Ferramenta de build de última geração para um desenvolvimento ágil. |
+| **ShadcnUi**     | Componentes prontos que podem ser customizados.                     |
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Como Instalar e Rodar
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Siga os passos abaixo para rodar o projeto localmente:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+1. **Clone o repositório:**
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+git clone https://github.com/mariaseverino/jogo-forca
+
+cd jogo-forca
+
+npm install
+
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 📌 Próximos Passos (Roadmap)
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+-   [ ] Adicionar suporte a dicas por categoria.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+-   [ ] Criar animações de transição com Framer Motion.
+
+-   [ ] Adicionar efeitos sonoros para acertos e erros.
+
+Feito com ❤️ por Maria Rita
